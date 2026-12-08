@@ -3,7 +3,7 @@ Imports System
 Imports System.Threading
 
 Public Class Blinker
-    Private Shared ReadOnly when As New Random()
+    Private Shared ReadOnly zwhen As New Random()
 
     Private clr As ConsoleColor
     Private time_ms As Integer
@@ -21,7 +21,7 @@ Public Class Blinker
     Friend Sub OnBlink()
         Console.SetCursorPosition(pt.xPos, pt.yPos)
 
-        If when.Next() Mod 3 = 0 Then
+        If zwhen.Next() Mod 3 = 0 Then
             Console.ForegroundColor = ConsoleColor.White
         Else
             Console.ForegroundColor = clr
