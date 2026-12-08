@@ -7,6 +7,15 @@ Namespace ConsoleAnimation
     Friend Module Program
         Sub Main(args As String())
             Console.CursorVisible = False
+            ' Caveat Platform:
+            'Console.SetWindowSize(
+            '  Math.Min(Console.WindowWidth, 80),
+            '  Math.Min(Console.WindowHeight, 25))
+            'Console.SetBufferSize(80, 25)
+            'Console.SetWindowSize(80, 25)
+            Console.BackgroundColor = ConsoleColor.Black
+            Console.ForegroundColor = ConsoleColor.White
+            Console.Clear()
 
             Dim blinkers As New List(Of Blinker)
 
